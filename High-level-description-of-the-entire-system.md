@@ -47,12 +47,13 @@ The environment plays a significant role in determining whether a zone can grow.
 
 For more details about specific functionalities and components of the simulation, visit the following pages::
 
-- [Analysis of the Region and Output](https://csegitlab.engineering.unt.edu/csce-2110/fall/fa-2024/section-551/team-5/simcity/-/wikis/Analysis-of-the-region-and-Output)
-- [Bonus Section](https://csegitlab.engineering.unt.edu/csce-2110/fall/fa-2024/section-551/team-5/simcity/-/wikis/Bonus-Section)
-- [Commercial Zone Functionality](https://csegitlab.engineering.unt.edu/csce-2110/fall/fa-2024/section-551/team-5/simcity/-/wikis/Commercial-zone-functionality)
-- [Industrial Zone Functionality](https://csegitlab.engineering.unt.edu/csce-2110/fall/fa-2024/section-551/team-5/simcity/-/wikis/Industrial-zone-functionality)
-- [Pollution Functionality](https://csegitlab.engineering.unt.edu/csce-2110/fall/fa-2024/section-551/team-5/simcity/-/wikis/Pollution-functionality)
-- [Residential Zone Functionality](https://csegitlab.engineering.unt.edu/csce-2110/fall/fa-2024/section-551/team-5/simcity/-/wikis/Residential-zone-functionality)
+- [Analysis of the Region and Output](https://github.com/Aseel-Sh/SimCity/wiki/Analysis-of-the-region-and-Output)
+- [Reading in the Configuration File and Region File, and Initializing the Simulation](https://github.com/Aseel-Sh/SimCity/wiki/Reading-in-the-Configuration-File-and-Region-File,-and-Initializing-the-Simulation)
+- [Bonus Section](https://github.com/Aseel-Sh/SimCity/wiki/Bonus-Section)
+- [Commercial Zone Functionality](https://github.com/Aseel-Sh/SimCity/wiki/Commercial-zone-functionality)
+- [Industrial Zone Functionality](https://github.com/Aseel-Sh/SimCity/wiki/Industrial-zone-functionality)
+- [Pollution Functionality](https://github.com/Aseel-Sh/SimCity/wiki/Pollution-functionality)
+- [Residential Zone Functionality](https://github.com/Aseel-Sh/SimCity/wiki/Residential-zone-functionality)
 
 ---
 
