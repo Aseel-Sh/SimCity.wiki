@@ -13,7 +13,7 @@ By providing functions to simulate changes (`runSim`) and analyze outputs (`prin
 The simulation relies on a **2D grid of pointers** (`std::vector<std::vector<Cell*>>`) to represent the region.
 
 <div align="center">
-  <center><p>For more details visit the ["High level description of the entire system"](https://github.com/Aseel-Sh/SimCity/wiki/High-level-description-of-the-entire-system) page</p></center>
+  <center><p>For more details visit the <a href="https://github.com/Aseel-Sh/SimCity/wiki/High-level-description-of-the-entire-system">High level description of the entire system</a> page</p></center>
 </div>
 
 This grid is the primary data structure used for:
