@@ -95,7 +95,7 @@ for (auto& row : clonedGrid) {
 
 Once the sub-region is created, its initial state is displayed, showing the population and pollution levels at the start. The simulation then runs on the sub-region using the same logic as the main simulation, allowing users to observe how the selected area evolves over time.
 
-The simulation is initiated using the [runSim](https://csegitlab.engineering.unt.edu/csce-2110/fall/fa-2024/section-551/team-5/simcity/-/wikis/Analysis-of-the-region-and-Output#1-runsimint-timelimit-int-refreshrate) method, which applies the growth logic for all cells within the sub-region. After the simulation is complete, metrics such as total population and pollution levels are displayed.
+The simulation is initiated using the [runSim](https://github.com/Aseel-Sh/SimCity/wiki/Analysis-of-the-region-and-Output#1-runsimint-timelimit-int-refreshrate) method, which applies the growth logic for all cells within the sub-region. After the simulation is complete, metrics such as total population and pollution levels are displayed.
 
 ```cpp
 std::cout << "Initial sub-region state (Time step 0):" << std::endl;
