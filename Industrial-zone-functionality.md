@@ -43,7 +43,10 @@ getAvailableWorkers() and modifyAvailableWorkers(int count):
 Allow Industrial cells to consume workers during population growth.
 getAvailableGoods() and modifyAvailableGoods(int count):
 Manage the goods produced and consumed across the simulation.
-For more details, visit the "High-Level Description of the Entire System".
+
+<div align="center">
+  <center><p>For more details visit the <a href="https://github.com/Aseel-Sh/SimCity/wiki/High-level-description-of-the-entire-system">High level description of the entire system</a> page</p></center>
+</div>
 
 **Functionality** 
 
