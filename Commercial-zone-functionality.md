@@ -33,7 +33,7 @@ The region also manages critical shared data:
 These resources are updated dynamically as cells grow or consume resources. The region provides utility functions like `getAvailableWorkers` and `modifyAvailableGoods` to enable cells to interact with these shared values.
 
 <div align="center">
-  <center><p>For more details visit the ["High level description of the entire system"](https://csegitlab.engineering.unt.edu/csce-2110/fall/fa-2024/section-551/team-5/simcity/-/wikis/High-level-description-of-the-entire-system) page</p></center>
+  <center><p>For more details visit the <a href="https://github.com/Aseel-Sh/SimCity/wiki/High-level-description-of-the-entire-system">High level description of the entire system</a> page</p></center>
 </div>
 
 ### Utility Functions for Environmental Interactions
@@ -45,7 +45,7 @@ The `Region` class also includes functions to evaluate environmental conditions,
 These utility functions allow commercial cells to assess their surroundings and make growth decisions based on the state of nearby cells and infrastructure.
 
 <div align="center">
-  <center><p>For more details visit the ["High level description of the entire system"](https://csegitlab.engineering.unt.edu/csce-2110/fall/fa-2024/section-551/team-5/simcity/-/wikis/High-level-description-of-the-entire-system) page</p></center>
+  <center><p>For more details visit the <a href="https://github.com/Aseel-Sh/SimCity/wiki/High-level-description-of-the-entire-system">High level description of the entire system</a> page</p></center>
 </div>
 
 
